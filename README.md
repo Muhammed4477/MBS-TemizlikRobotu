@@ -30,10 +30,13 @@
 
 ## 📸 Real Hardware Prototype
 
-| Live Test on `100 × 50 cm` Whiteboard | Benchtop Electronics & Mechanics |
-| :---: | :---: |
-| ![Live test on vertical whiteboard](docs/media/whiteboard_test.jpg) | ![Benchtop prototype](docs/media/prototype_bench.jpg) |
-| *Tracking calibrated coordinates (`A`, `D`, `R`) while suspended by dual cables.* | *Arduino Uno, 2× 28BYJ-48 + ULN2003 winches, 3 buttons, cleaning pad & 5V powerbank.* |
+<div align="center">
+
+![Benchtop prototype](docs/media/prototype_bench.jpg)
+
+*Benchtop prototype: Arduino Uno, 2× 28BYJ-48 + ULN2003 winches, 3 control pushbuttons, cleaning pad, and 5V powerbank.*
+
+</div>
 
 ---
 

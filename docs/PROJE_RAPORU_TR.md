@@ -79,6 +79,6 @@ Sistem iki aşamada doğrulanmıştır:
 
 ## Ek: Prototip ve Yönerge Görselleri
 
-| Dikey Tahta Testi | Masaüstü Prototip Görünümü | Ders Proje Yönergesi |
-| :---: | :---: | :---: |
-| ![Dikey Tahta Testi](media/whiteboard_test.jpg) | ![Masaüstü Prototip](media/prototype_bench.jpg) | ![Proje Yönergesi](media/assignment_spec.jpg) |
+| Masaüstü Prototip Görünümü | Ders Proje Yönergesi |
+| :---: | :---: |
+| ![Masaüstü Prototip](media/prototype_bench.jpg) | ![Proje Yönergesi](media/assignment_spec.jpg) |
