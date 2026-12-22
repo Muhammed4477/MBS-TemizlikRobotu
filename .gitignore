@@ -1,0 +1,29 @@
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+.clang_complete
+.gcc-flags.json
+compile_commands.json
+
+# Arduino IDE / Build Artifacts
+*.hex
+*.elf
+*.bin
+*.o
+*.d
+build/
+
+# Raw uncropped local screenshots (clean cropped copies live in docs/media/)
+Ekran Resmi*.jpg
+WhatsApp Image*.jpeg
+
+# IDE & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS Files
+.DS_Store
+Thumbs.db
